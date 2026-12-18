@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pocket Reply Counter</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <header><div><small id="workday-label">UTC workday</small><h1><span id="count">0</span> <em>/ 150</em></h1></div><div id="milestone"></div></header>
+    <section class="session-card">
+      <div><strong id="timer">0m worked</strong><span id="rate">Timer stopped</span></div>
+      <button id="session-toggle">Start Work</button>
+      <div id="pace" class="pace" hidden></div>
+    </section>
+    <section class="settings">
+      <label for="hours">Target workday</label>
+      <select id="hours">
+        <option value="6">6 hours</option><option value="7">7 hours</option>
+        <option value="8">8 hours</option><option value="9">9 hours</option>
+        <option value="10">10 hours</option><option value="11">11 hours</option>
+        <option value="12">12 hours</option>
+      </select>
+      <label class="switch-row"><span>Floating counter</span><input id="widget-visible" type="checkbox"></label>
+    </section>
+    <section><h2>Workday sessions <span class="local-note">(local time)</span></h2><div id="sessions" class="list"></div></section>
+    <details><summary>History</summary><div id="history" class="list history"></div></details>
+    <div class="footer-actions"><button id="export">Export CSV</button><button id="reset" class="danger">Reset today</button></div>
+    <p class="privacy">Stored locally. No webpage or customer data is read.</p>
+    <dialog id="session-editor">
+      <form method="dialog" id="session-editor-form">
+        <h2>Edit session end</h2>
+        <label for="session-end">Local end time</label>
+        <input id="session-end" type="datetime-local" required>
+        <p id="session-editor-error" class="form-error" hidden></p>
+        <div class="dialog-actions">
+          <button type="button" id="cancel-session-edit">Cancel</button>
+          <button type="submit" class="primary">Save</button>
+        </div>
+      </form>
+    </dialog>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

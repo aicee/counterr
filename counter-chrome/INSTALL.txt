@@ -1,0 +1,17 @@
+Pocket Reply Counter — Chrome
+
+1. Extract this ZIP and keep the chrome folder in a permanent location.
+2. Open chrome://extensions in Google Chrome.
+3. Enable Developer mode in the top-right corner.
+4. Click Load unpacked and choose the chrome folder containing manifest.json.
+5. Pin Pocket Reply Counter from the Extensions menu.
+6. Refresh your normal webpages to show the floating counter.
+
+Use +1 / -1 to count. Use the toolbar popup to start/stop work sessions,
+view history, change the target workday, show/hide the widget, or export CSV.
+Shortcut: Option+Shift+R on macOS; Alt+Shift+R on other platforms.
+Customize shortcuts at chrome://extensions/shortcuts.
+
+Data stays in this Chrome profile. Firefox data is not automatically transferred.
+The existing recovered September 10 entry is included by the shared source.
+The widget cannot appear on Chrome internal pages or the Chrome Web Store.
